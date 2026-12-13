@@ -1,0 +1,16 @@
+.env*
+!.env.example
+reports/
+.n8n/
+*.sqlite*
+*.pem
+*.key
+credentials*.json
+executions*.json
+*.log
+node_modules/
+workflows/*
+!workflows/ai-progress-reporter.json
+!workflows/project-assistant-agent.json
+
+*.local.json
